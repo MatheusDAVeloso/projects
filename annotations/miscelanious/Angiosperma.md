@@ -1,0 +1,1 @@
+São as únicas plantas que desenvolvem flores e frutos

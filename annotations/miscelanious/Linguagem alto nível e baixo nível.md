@@ -1,0 +1,3 @@
+Uma linguagem de alto nível é uma forma de expressar algo — por exemplo de um departamento de TI para um departamento administrativo — de forma que o outro consiga compreender de forma clara, abstraindo a parte técnica.
+
+Exemplo, dentro do departamento de TI é correto se dizer que a "requisição ao banco de dados teve um timeout e por isso não pode ter um download dos dados guardados no armazenamento persistente", mas ao passar ao departamento de administração, pode-se dizer apenas que "a internet demorou carregar as informações".
