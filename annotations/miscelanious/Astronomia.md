@@ -1,0 +1,1 @@
+Ao olhar para o céu a noite, sem intervenção de luz artificial, é possível ver de 1000 a 5000 estrelas. Porém, o olho humano consegue ver menos de 1% de toda a extensão da nossa própria galáxia, a Via Láctea.
