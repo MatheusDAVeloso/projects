@@ -21,6 +21,7 @@ Crie um sistema de pontos onde pode ser colocado propriedades que podem modifica
 - Destreza — O quanto você consegue desviar de um tomate jogado em você
 - Sabedoria — Saber que não se faz uma salada de tomate
 - Carisma — Saber vender uma salada de tomate
+É importante lembrar que esses atributos não são fixos ou regras universais de RPG, apenas uma referência.
 
 ## Locomoção
 Como é a locomoção ou meios de transporte para se movimentar pelo mundo

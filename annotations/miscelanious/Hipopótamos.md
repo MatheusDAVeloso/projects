@@ -1,1 +1,0 @@
-Hipopótamos não são gordos, na verdade aquilo é basicamente músculo.

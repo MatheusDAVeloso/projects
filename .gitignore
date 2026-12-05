@@ -1,4 +1,7 @@
 # General Configuration
 annotations/.obsidian/
+annotations/gdd/
+annotations/private/
+
 .vscode/c_cpp_properties.json
 *.exe
