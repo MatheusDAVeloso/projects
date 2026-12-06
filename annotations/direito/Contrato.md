@@ -1,5 +1,9 @@
+---
+aliases:
+  - acordo de vontades
+---
 ## Definição
-Um contrato é a obrigação entre duas partes — que podem ser uma ou várias pessoas jurídicas ou físicas (pessoas ou empresas) — de dar ou receber coisa certa ou incerta ou prestação de fazer ou de omissão. É conhecido por "fazer a lei entre duas partes".
+Um contrato é um acordo de vontades que gera uma [[Obrigação|obrigação]] entre duas partes — que podem ser uma ou várias pessoas jurídicas ou físicas (pessoas ou empresas) — de dar ou receber coisa certa ou incerta ou prestação de fazer ou de omissão. É conhecido por "fazer a lei entre duas partes".
 
 ## Tipos de contratos
 Existe o contrato formal e o informal. O informal pode ser, por exemplo, verbal — quando em uma lanchonete você pede um café. Ali foi um contrato verbal do que foi pedido, quem entregará e como.
@@ -18,7 +22,7 @@ Se alguma parte vai contra o que está determinado em lei, é chamado de lei abu
 * Cláusulas
 	* Aqui entraria o prazo, como deve ser entregue, o que será entregue e todas as regras referentes ao objeto.
 * Preço
-	* Que informa o valor do contrato
+	* Local onde informa o valor do objeto da prestação. O pagamento se monetário, não deve ser feito em ouro ou moeda estrangeira, salvo se estiver em exceções. Aqui também entra [[Obrigação#Pagamento dentro de Obrigações|as regras de pagamento de uma obrigação]].
 * Assinatura de testemunhas
 	* Sem isso, o contrato não tem valor. No governo do Bolsonaro, ele entendeu que se uma assinatura pode ser associada e certificada de que é de determinado indivíduo, então ela é válida judicialmente, e assim se tem a assinatura digital (a do gov).
 * Cláusulas Adicionais
