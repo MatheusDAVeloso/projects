@@ -2,8 +2,17 @@
 Você tem um único computador que tem como capacidade de armazenamento o seu disco rígido e sua capacidade de processamento a sua CPU. Mas e se quisesse que vários computadores compartilhassem dados e processamento? É aí que nascem os [[Sistema|sistemas]] distribuídos. Eles são feitos para compartilhar armazenamento — como data centers — ou processamento ou ambos.
 
 ## Definição
-Um [[Sistema|sistema]] distribuído é quando várias máquinas podem compartilham dados (a fim de ampliar a capacidade de armazenamento) e dividirem o processamento de tarefas (para que algo que em um único computador pudesse demorar semanas, com o [[Sistema|sistema]] distribuído ele demoraria algumas horas).
+Um [[Sistema|sistema]] distribuído é quando várias máquinas — chamados de nós — podem compartilham dados (a fim de ampliar a capacidade de armazenamento) e dividirem o processamento de tarefas (para que algo que em um único computador pudesse demorar semanas, com o [[Sistema|sistema]] distribuído ele demoraria algumas horas).
 
+## Prós
+- Alta escalabilidade e flexibilidade
+- Consegue suportar altas demandas de tráfego
+- Quando um nó tem problemas, os outros nós podem suprir.
+
+## Contras
+- É mais caro de implementar, desenvolver e manter do que o [[Sistemas Centralizados|sistema centralizado]] e o [[Sistemas Descentralizados|sistema descentralizado]]
+
+---
 ## Utilização
 É utilizado quando se há uma grande quantidade de dados sendo trafegados ou requisitado, e é necessário sempre ampliar sua capacidade sem precisar mexer no software ou fazer upgrade nos hardwares.
 
@@ -35,7 +44,4 @@ Os [[Sistema|sistemas]] distribuídos são utilizados em:
 - Computação em núvem
 - Bancos
 - Engenharia de dados
-- Web
-
-## Vantagens
-A vantagem de se utilizar um [[Sistema|sistema]] distribuído é que quando um nó (computador atrelado a rede) tem problemas, os outros nós podem suprir.
+- Internet

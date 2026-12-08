@@ -1,8 +1,9 @@
 ---
 aliases:
   - sistema operacional
+  - sistemas operacionais de uso geral
 ---
-Um [[Sistema|sistema]] operacional é um software que atua na comunicação entre o hardware e outras aplicações. O kernel é o núcleo do [[Sistema|sistema]] operacional, responsável por fazer o escalonamento de aplicações, o gerenciamento dos [[Driver|drivers]], dentre outras tarefas.
+Um [[Sistema|sistema]] operacional é um software que atua na comunicação entre o hardware e outras aplicações — sendo a interface entre o usuário e a máquina. O kernel é o núcleo do [[Sistema|sistema]] operacional, responsável por fazer o escalonamento de aplicações, o gerenciamento dos [[Driver|drivers]], dentre outras tarefas.
 
 Há vários tipos de Kernel:
 

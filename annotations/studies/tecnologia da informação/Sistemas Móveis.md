@@ -1,0 +1,3 @@
+Um [[Sistema|sistema]] móvel é a combinação do que já existe de um [[Sistemas Operacionais|sistema operacional]], porém combinado a otimização de temperatura e bateria, com implementações nativas de tela sensível ao toque, serviços de localização (como o GPS), NFC, câmera, dentre outras coisas feitas para um aparelho móvel.
+
+Notebook, mesmo sendo móveis, ainda utilizam [[Sistemas Operacionais|sistemas operacionais de uso geral]].
