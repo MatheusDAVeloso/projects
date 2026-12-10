@@ -1,0 +1,1 @@
+São [[Sistema|sistemas]] que multiplexam a CPU — dividindo o tempo de cada tarefa ao processador, fazendo um pouco de cada — a fim de permitir que vários usuários utilizem a mesma máquina com a sensação de estar mexendo de forma independente. Estes [[Sistema|sistemas]] focam em tempo de resposta rápida aos usuários.

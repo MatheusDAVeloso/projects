@@ -1,0 +1,1 @@
+Quem prescreve os medicamentos são os médicos, os farmacêuticos apenas dispensam.
