@@ -20,24 +20,14 @@ class _GameplayScreenState extends State<GameplayScreen> {
       isInitialized = true;
     }
 
-    return _PageConfiguration(
-      children: [
-        _Virus(virusState: widget.virusState),
-      ],
-    );
-  }
-}
-
-class _PageConfiguration extends StatelessWidget {
-  final List<Widget> children;
-  const new({super.key, required this.children});
-
-  @override
-  Widget build(BuildContext context) {
     return Scaffold(
       body: SafeArea(
-        child: Stack(
-          children: children,
+        child: Center(
+          child: Stack(
+            children: [
+              _Virus(virusState: widget.virusState),
+            ],
+          ),
         ),
       ),
     );
