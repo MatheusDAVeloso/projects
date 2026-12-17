@@ -33,3 +33,6 @@ Aqui irá informar qual arquitetura se utilizará, que pode ser tanto uma padron
 
 ### Forma de se codar
 Aqui entrará coisas como SOLID, preferências da empresa, guard clauses ou como será feito a injeção de dependência.
+
+### Estados Globais
+Aqui listará as variáveis do projeto

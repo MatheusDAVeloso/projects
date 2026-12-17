@@ -8,6 +8,9 @@ Pensei em fazer uma espécie de jogo inspirado em Flappy Bird onde um vírus pre
 **Referências**
 Flappy Bird
 
+**O que deve ter no mínimo**
+Toda a mecânica e gameplay fundamental de Flappy Bird
+
 **Nome do Projeto**
 Virus Flap
 
