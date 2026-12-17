@@ -19,7 +19,7 @@ Os glóbulos brancos
 
 **Navegação**
 * Tela Inicial
-	* Opção  de Jogar -> Tela de jogo
+	* Opção de Jogar -> Tela de jogo
 	* Opção de Sair
 * Tela de jogo
 	* Um "x" no canto superior direito -> Tela inicial

@@ -8,25 +8,19 @@
         // FLUTTER
         // ——————————————————————————————————————————————————
         {
-            "name": "Flutter — Profile Mode",
-            "type": "dart",
-            "cwd": "projects/flutter",
-            "request": "launch",
-            "flutterMode": "profile"
-        },
-        {
-            "name": "Flutter — Debug Mode",
+            "name": "Flutter RPG — Debug Mode",
             "type": "dart",
             "cwd": "projects/flutter",
             "request": "launch",
             "flutterMode": "debug"
         },
         {
-            "name": "Flutter — Release Mode",
+            "name": "Flutter Virus Flap — Debug Mode",
             "type": "dart",
-            "cwd": "projects/flutter",
+            "cwd": "projects/flutter/",
+            "program": "${workspaceFolder}/projects/flutter/lib/virus_flap/main.dart",
             "request": "launch",
-            "flutterMode": "release"
+            "flutterMode": "debug",
         },
         // ——————————————————————————————————————————————————
         // TypeScript
