@@ -16,8 +16,10 @@ class _GameplayScreenState extends State<GameplayScreen> {
   @override
   Widget build(BuildContext context) {
     if (!isInitialized) {
-      widget.onInitialize(context);
-      isInitialized = true;
+      WidgetsBinding.instance.addPostFrameCallback((timeStamp) {
+        widget.onInitialize(context);
+        isInitialized = true;
+      });
     }
 
     return Scaffold(

@@ -10,7 +10,7 @@ import 'package:flutter_application/virus_flap/dev_layer/global_states/virus_sta
 
 class AppRouter {
   // ——————————————————————————————————————————————————
-  // ROUTER
+  // PAGES CONFIGURATION
   // ——————————————————————————————————————————————————
   static Map<String, WidgetBuilder> routes = {
     RoutesEnum.home: (context) {
@@ -32,21 +32,19 @@ class AppRouter {
     },
 
     RoutesEnum.gameplay: (context) {
-      return Builder(
-        builder: (context) {
-          final GameplayConnection gameplayConnection = GameplayConnection();
-          return ListenableBuilder(
-            listenable: gameplayConnection,
-            builder: (context, child) {
-              return GameplayScreen(
-                virusState: VirusState(),
-                onInitialize: (gameplayScreenContext) {
-                  gameplayConnection.initializeVirus(
-                    positionX: (MediaQuery.of(gameplayScreenContext).size.width / 2) - (VirusState().radio / 2),
-                    positionY: (MediaQuery.of(gameplayScreenContext).size.height / 2) - (VirusState().radio),
-                  );
-                },
+      final GameplayConnection gameplayConnection = GameplayConnection();
+      return ListenableBuilder(
+        listenable: gameplayConnection,
+        builder: (context, child) {
+          return GameplayScreen(
+            virusState: VirusState(),
+            onInitialize: (gameplayScreenContext) {
+              gameplayConnection.initializeVirusPosition(
+                positionX: (MediaQuery.of(gameplayScreenContext).size.width / 2) - (VirusState().radio / 2),
+                positionY: (MediaQuery.of(gameplayScreenContext).size.height / 2) - (VirusState().radio),
               );
+
+              gameplayConnection.startGameplay();
             },
           );
         },
