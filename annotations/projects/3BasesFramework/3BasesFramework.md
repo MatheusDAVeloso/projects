@@ -22,3 +22,5 @@ Exemplo:
 * Agora a Base de Design entende melhor o pedido solicitado. Então ela fará habilidades e um sistema de combate e um cenário que favoreça ao jogador, fazendo-o ser possível ganhar. Aqui não cabe ao Executivo falar como ele quer o cenário ou como será o sistema de combate. A Base de Design tem competência e autonomia suficiente para entender, e que ainda ficará dentro do escopo estabelecido pela Base Executiva.
 
 Ou seja, a Base Executiva não é a chefe geral, ela apenas esclarece a ideia. Todas as 3 Bases na verdade são a mesma pessoa, apenas mudando de "cargo" (ou melhor, mentalidade) para identificar algum problema naquela área. A pessoa pode sim, inicialmente escrever que a sala terá objetos  "X", "Y" e "Z", em um lugar medieval e que utilizará de SQL para guardar os dados em um save. Esse framework apenas visa conseguir facilitar a pessoa a escrever, separando o que é de cada Base, a fim de identificar possíveis conflitos.
+
+Cada base também tem seus "operários". Eles são especialistas em coisas mais específicas da base.
