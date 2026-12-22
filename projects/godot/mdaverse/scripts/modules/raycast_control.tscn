@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dcucbxofkdbwj"]
+
+[ext_resource type="Script" uid="uid://car3np4t7kshj" path="res://scripts/modules/raycast_control.gd" id="1_fum0u"]
+
+[node name="RaycastControl" type="Node3D" unique_id=905547617]
+script = ExtResource("1_fum0u")
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=2085310917]
